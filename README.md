@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Adobe Firefly & Adobe Firefly Services](https://adobe.com)**  
-
-  Commercially safe generative AI creative suite and enterprise REST APIs automating text-to-image, generative fill, object compositing, and Photoshop/InDesign batch production.
-
-
-
-- **[OpenAI Image Generation (GPT Image / DALL-E)](https://openai.com)**  
-
-  Multimodal image synthesis and conversational editing platform integrated into ChatGPT and the OpenAI API for high-precision visual rendering and instruction following.
-
-
-
-- **[Midjourney](https://midjourney.com)**  
-
-  Leading independent AI visual synthesis platform renowned for artistic aesthetics, style reference consistency, and web/Discord collaborative creation.
-
-
-
-- **[Runway (Gen-3 / Gen-4)](https://runwayml.com)**  
-
-  Applied AI media studio offering controllable text-to-video, video-to-video stylization, motion brush direction, and browser-based non-linear video editing.
-
-
-
-- **[Canva Magic Studio](https://canva.com)**  
-
-  All-in-one visual design platform embedding AI image generation, Magic Eraser/Expand, automated presentation design, and brand-kit copywriting for teams.
-
-
-
-- **[Stability AI (DreamStudio & Stability API)](https://stability.ai)**  
-
-  Generative media provider offering hosted APIs and enterprise licensing for Stable Diffusion image, video, audio, and 3D asset generation models.
-
-
-
-- **[Synthesia](https://synthesia.io)**  
-
-  Enterprise AI video communications platform transforming text scripts into studio-quality training and marketing videos featuring expressive digital avatars in 140+ languages.
-
-
-
-- **[Photoroom](https://photoroom.com)**  
-
-  AI photo editing and e-commerce creative API automating instant background removal, AI shadows, virtual staging, and batch product catalog rendering.
-
-
-
-- **[Jasper](https://jasper.ai)**  
-
-  Enterprise AI marketing copilot and content automation platform engineered for on-brand campaign copywriting, visual asset generation, and multi-channel localization.
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[OpenAI Image Generation (GPT Image / DALL-E)](https://openai.com)** | Multimodal image synthesis and conversational editing platform integrated into ChatGPT and the OpenAI API for high-precision visual rendering and instruction following. | ChatGPT Go at $8/mo; ChatGPT Plus at $20/mo | Free-forever tier limited to 2–3 images per rolling 24-hour window | $1.25T valuation (Nov 2026) |
+| **[Adobe Firefly & Adobe Firefly Services](https://adobe.com)** | Commercially safe generative AI creative suite and enterprise REST APIs automating text-to-image, generative fill, object compositing, and Photoshop/InDesign batch production. | Firefly Standard at $9.99/mo (2,000 generative credits/mo) | Free-forever tier with limited daily image/video generations | ~$84B market cap ($26.64B FY26 revenue) |
+| **[Canva Magic Studio](https://canva.com)** | All-in-one visual design platform embedding AI image generation, Magic Eraser/Expand, automated presentation design, and brand-kit copywriting for teams. | Canva Pro at $18/mo ($12/mo billed annually at $144/yr) | Free-forever tier with ~20 total trial AI uses; Pro AI tools (Background Remover, Magic Expand) locked | $42B valuation ($3.7B–$4.4B ARR) |
+| **[Runway (Gen-3 / Gen-4)](https://runwayml.com)** | Applied AI media studio offering controllable text-to-video, video-to-video stylization, motion brush direction, and browser-based non-linear video editing. | Standard at $15/mo ($12/mo billed annually; 625 credits/mo) | Free-forever tier with 125 one-time non-refilling credits | $5.3B valuation ($200M+ ARR) |
+| **[Synthesia](https://synthesia.io)** | Enterprise AI video communications platform transforming text scripts into studio-quality training and marketing videos featuring expressive digital avatars in 140+ languages. | Starter at $19/mo ($14/mo billed annually; 1,250 extra credits/mo) | Free-forever Basic plan with 10 min/mo (500 credits), watermarked, no MP4 downloads, 9 avatars | $4B valuation ($150M ARR) |
+| **[Stability AI (DreamStudio & Stability API)](https://stability.ai)** | Generative media provider offering hosted APIs and enterprise licensing for Stable Diffusion image, video, audio, and 3D asset generation models. | Creator Plan at $19/mo (2,000 credits); API pay-as-you-go from $0.025/image | 25 one-time free API credits; 500–1,000 one-time free trial credits on web app | ~$1.8B valuation (2026 est.) |
+| **[Jasper](https://jasper.ai)** | Enterprise AI marketing copilot and content automation platform engineered for on-brand campaign copywriting, visual asset generation, and multi-channel localization. | Pro at $69/mo ($59/mo billed annually) | 7-day free trial of Pro plan (credit card required; full feature access during trial) | $1.5B valuation |
+| **[Photoroom](https://photoroom.com)** | AI photo editing and e-commerce creative API automating instant background removal, AI shadows, virtual staging, and batch product catalog rendering. | Pro at $12.99/mo ($7.50/mo billed annually at ~$90/yr; 1,000 exports/mo) | Free-forever tier capped at 100–250 exports/mo, personal/non-commercial use only | $500M valuation (~$94M ARR) |
+| **[Midjourney](https://midjourney.com)** | Leading independent AI visual synthesis platform renowned for artistic aesthetics, style reference consistency, and web/Discord collaborative creation. | Basic at $10/mo ($8/mo billed annually; 3.3 Fast GPU hours/mo) | No permanent free tier or trial; occasional limited-time promo trials or fluctuating Niji·Journey mobile trials | ~$500M est. ARR (bootstrapped, no VC valuation) |
 
 
 
