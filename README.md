@@ -60,93 +60,93 @@ The global **Creative & Generative AI Services** market is estimated at **$45B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Stable Diffusion WebUI (AUTOMATIC1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** [![GitHub stars](https://img.shields.io/github/stars/AUTOMATIC1111/stable-diffusion-webui?style=social&color=white)](https://github.com/AUTOMATIC1111/stable-diffusion-webui/stargazers)  
+- **[Stable Diffusion WebUI (AUTOMATIC1111)](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** [![GitHub_Stars](https://img.shields.io/github/stars/AUTOMATIC1111/stable-diffusion-webui?style=social&color=white)](https://github.com/AUTOMATIC1111/stable-diffusion-webui/stargazers)  
   Feature-rich browser interface for diffusion models supporting ControlNet, LoRA training/merging, inpainting, outpainting, and hundreds of community extensions.
 
-- **[Open-WebUI](https://github.com/open-webui/open-webui)** [![GitHub stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
+- **[Open-WebUI](https://github.com/open-webui/open-webui)** [![GitHub_Stars](https://img.shields.io/github/stars/open-webui/open-webui?style=social&color=white)](https://github.com/open-webui/open-webui/stargazers)  
   Extensible self-hosted AI workspace integrating local/cloud LLMs (for Jasper-style copywriting) directly with ComfyUI and Automatic1111 image generation pipelines.
 
-- **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** [![GitHub stars](https://img.shields.io/github/stars/comfyanonymous/ComfyUI?style=social&color=white)](https://github.com/comfyanonymous/ComfyUI/stargazers)  
+- **[ComfyUI](https://github.com/comfyanonymous/ComfyUI)** [![GitHub_Stars](https://img.shields.io/github/stars/comfyanonymous/ComfyUI?style=social&color=white)](https://github.com/comfyanonymous/ComfyUI/stargazers)  
   The most powerful modular, node-based graphical interface and backend engine for designing, executing, and API-serving reproducible Stable Diffusion, FLUX, and video generation pipelines.
 
-- **[Penpot](https://github.com/penpot/penpot)** [![GitHub stars](https://img.shields.io/github/stars/penpot/penpot?style=social&color=white)](https://github.com/penpot/penpot/stargazers)  
+- **[Penpot](https://github.com/penpot/penpot)** [![GitHub_Stars](https://img.shields.io/github/stars/penpot/penpot?style=social&color=white)](https://github.com/penpot/penpot/stargazers)  
   Open-source, web-based design and prototyping platform built on open web standards (SVG) with AI plugin extensibility as an alternative to Canva/Figma.
 
-- **[Upscayl](https://github.com/upscayl/upscayl)** [![GitHub stars](https://img.shields.io/github/stars/upscayl/upscayl?style=social&color=white)](https://github.com/upscayl/upscayl/stargazers)  
+- **[Upscayl](https://github.com/upscayl/upscayl)** [![GitHub_Stars](https://img.shields.io/github/stars/upscayl/upscayl?style=social&color=white)](https://github.com/upscayl/upscayl/stargazers)  
   Free and open-source AI image upscaler using Real-ESRGAN models to enhance and enlarge low-resolution images without losing quality.
 
-- **[Fooocus](https://github.com/lllyasviel/Fooocus)** [![GitHub stars](https://img.shields.io/github/stars/lllyasviel/Fooocus?style=social&color=white)](https://github.com/lllyasviel/Fooocus/stargazers)  
+- **[Fooocus](https://github.com/lllyasviel/Fooocus)** [![GitHub_Stars](https://img.shields.io/github/stars/lllyasviel/Fooocus?style=social&color=white)](https://github.com/lllyasviel/Fooocus/stargazers)  
   Streamlined, Midjourney-inspired open-source image generation interface eliminating complex parameter tuning while delivering high aesthetic quality out of the box.
 
-- **[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)** [![GitHub stars](https://img.shields.io/github/stars/xinntao/Real-ESRGAN?style=social&color=white)](https://github.com/xinntao/Real-ESRGAN/stargazers)  
+- **[Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)** [![GitHub_Stars](https://img.shields.io/github/stars/xinntao/Real-ESRGAN?style=social&color=white)](https://github.com/xinntao/Real-ESRGAN/stargazers)  
   Practical open-source algorithm and toolkit for general image and video super-resolution upscaling and artifact restoration.
 
-- **[Diffusers (Hugging Face)](https://github.com/huggingface/diffusers)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/diffusers?style=social&color=white)](https://github.com/huggingface/diffusers/stargazers)  
+- **[Diffusers (Hugging Face)](https://github.com/huggingface/diffusers)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/diffusers?style=social&color=white)](https://github.com/huggingface/diffusers/stargazers)  
   The go-to Python library for state-of-the-art pretrained diffusion models across image, video, and audio generation with PyTorch optimization.
 
-- **[ControlNet (lllyasviel)](https://github.com/lllyasviel/ControlNet)** [![GitHub stars](https://img.shields.io/github/stars/lllyasviel/ControlNet?style=social&color=white)](https://github.com/lllyasviel/ControlNet/stargazers)  
+- **[ControlNet (lllyasviel)](https://github.com/lllyasviel/ControlNet)** [![GitHub_Stars](https://img.shields.io/github/stars/lllyasviel/ControlNet?style=social&color=white)](https://github.com/lllyasviel/ControlNet/stargazers)  
   Neural network architecture adding precise spatial conditioning (canny edges, depth maps, human pose, scribbles) to diffusion models for controllable visual composition.
 
-- **[InvokeAI](https://github.com/invoke-ai/InvokeAI)** [![GitHub stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=social&color=white)](https://github.com/invoke-ai/InvokeAI/stargazers)  
+- **[InvokeAI](https://github.com/invoke-ai/InvokeAI)** [![GitHub_Stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=social&color=white)](https://github.com/invoke-ai/InvokeAI/stargazers)  
   Production-grade creative engine for Stable Diffusion and FLUX featuring a unified infinite Unified Canvas, layer-based inpainting, and multi-user studio workflows.
 
-- **[Generative Models (Stability AI)](https://github.com/Stability-AI/generative-models)** [![GitHub stars](https://img.shields.io/github/stars/Stability-AI/generative-models?style=social&color=white)](https://github.com/Stability-AI/generative-models/stargazers)  
+- **[Generative Models (Stability AI)](https://github.com/Stability-AI/generative-models)** [![GitHub_Stars](https://img.shields.io/github/stars/Stability-AI/generative-models?style=social&color=white)](https://github.com/Stability-AI/generative-models/stargazers)  
   Official open-source repository for Stability AI's foundational image and video diffusion models including SDXL and Stable Video Diffusion.
 
-- **[WhisperX](https://github.com/m-bain/whisperX)** [![GitHub stars](https://img.shields.io/github/stars/m-bain/whisperX?style=social&color=white)](https://github.com/m-bain/whisperX/stargazers)  
+- **[WhisperX](https://github.com/m-bain/whisperX)** [![GitHub_Stars](https://img.shields.io/github/stars/m-bain/whisperX?style=social&color=white)](https://github.com/m-bain/whisperX/stargazers)  
   Fast automatic speech recognition with word-level timestamps and speaker diarization for automated video captions and dubbing pipelines.
 
-- **[rembg](https://github.com/danielgatis/rembg)** [![GitHub stars](https://img.shields.io/github/stars/danielgatis/rembg?style=social&color=white)](https://github.com/danielgatis/rembg/stargazers)  
+- **[rembg](https://github.com/danielgatis/rembg)** [![GitHub_Stars](https://img.shields.io/github/stars/danielgatis/rembg?style=social&color=white)](https://github.com/danielgatis/rembg/stargazers)  
   High-accuracy open-source background removal library and CLI/API tool providing Photoroom-grade foreground segmentation for product photography.
 
-- **[FLUX.1 (Black Forest Labs)](https://github.com/black-forest-labs/flux)** [![GitHub stars](https://img.shields.io/github/stars/black-forest-labs/flux?style=social&color=white)](https://github.com/black-forest-labs/flux/stargazers)  
+- **[FLUX.1 (Black Forest Labs)](https://github.com/black-forest-labs/flux)** [![GitHub_Stars](https://img.shields.io/github/stars/black-forest-labs/flux?style=social&color=white)](https://github.com/black-forest-labs/flux/stargazers)  
   State-of-the-art open-weight rectified flow transformer family (`FLUX.1-dev`, `FLUX.1-schnell`, `FLUX.1-Fill`) delivering photorealistic image synthesis and accurate typography.
 
-- **[IOPaint (Lama Cleaner)](https://github.com/Sanster/IOPaint)** [![GitHub stars](https://img.shields.io/github/stars/Sanster/IOPaint?style=social&color=white)](https://github.com/Sanster/IOPaint/stargazers)  
+- **[IOPaint (Lama Cleaner)](https://github.com/Sanster/IOPaint)** [![GitHub_Stars](https://img.shields.io/github/stars/Sanster/IOPaint?style=social&color=white)](https://github.com/Sanster/IOPaint/stargazers)  
   Open-source image inpainting and outpainting tool powered by SOTA AI models for object removal, watermark cleanup, and generative fill.
 
-- **[Wan2.1 (Alibaba Wan Video)](https://github.com/Wan-Video/Wan2.1)** [![GitHub stars](https://img.shields.io/github/stars/Wan-Video/Wan2.1?style=social&color=white)](https://github.com/Wan-Video/Wan2.1/stargazers)  
+- **[Wan2.1 (Alibaba Wan Video)](https://github.com/Wan-Video/Wan2.1)** [![GitHub_Stars](https://img.shields.io/github/stars/Wan-Video/Wan2.1?style=social&color=white)](https://github.com/Wan-Video/Wan2.1/stargazers)  
   Leading open-weight video foundation model suite supporting high-definition text-to-video, image-to-video, video editing, and visual text generation on consumer and enterprise GPUs.
 
-- **[F5-TTS](https://github.com/SWivid/F5-TTS)** [![GitHub stars](https://img.shields.io/github/stars/SWivid/F5-TTS?style=social&color=white)](https://github.com/SWivid/F5-TTS/stargazers)  
+- **[F5-TTS](https://github.com/SWivid/F5-TTS)** [![GitHub_Stars](https://img.shields.io/github/stars/SWivid/F5-TTS?style=social&color=white)](https://github.com/SWivid/F5-TTS/stargazers)  
   Open-source flow-matching text-to-speech and zero-shot voice cloning framework for automated voiceovers and multilingual video dubbing.
 
-- **[SadTalker](https://github.com/OpenTalker/SadTalker)** [![GitHub stars](https://img.shields.io/github/stars/OpenTalker/SadTalker?style=social&color=white)](https://github.com/OpenTalker/SadTalker/stargazers)  
+- **[SadTalker](https://github.com/OpenTalker/SadTalker)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenTalker/SadTalker?style=social&color=white)](https://github.com/OpenTalker/SadTalker/stargazers)  
   Open-source audio-driven talking-head avatar synthesis framework generating realistic 3D motion coefficients from a single portrait image.
 
-- **[CogVideoX (THUDM)](https://github.com/THUDM/CogVideo)** [![GitHub stars](https://img.shields.io/github/stars/THUDM/CogVideo?style=social&color=white)](https://github.com/THUDM/CogVideo/stargazers)  
+- **[CogVideoX (THUDM)](https://github.com/THUDM/CogVideo)** [![GitHub_Stars](https://img.shields.io/github/stars/THUDM/CogVideo?style=social&color=white)](https://github.com/THUDM/CogVideo/stargazers)  
   Open-source diffusion transformer framework for coherent text-to-video and image-to-video generation with fine-tuning support for custom visual styles.
 
-- **[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)** [![GitHub stars](https://img.shields.io/github/stars/lllyasviel/stable-diffusion-webui-forge?style=social&color=white)](https://github.com/lllyasviel/stable-diffusion-webui-forge/stargazers)  
+- **[Stable Diffusion WebUI Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge)** [![GitHub_Stars](https://img.shields.io/github/stars/lllyasviel/stable-diffusion-webui-forge?style=social&color=white)](https://github.com/lllyasviel/stable-diffusion-webui-forge/stargazers)  
   Performance-optimized fork of AUTOMATIC1111 WebUI with faster inference, lower VRAM usage, and native FLUX/SDXL support.
 
-- **[HunyuanVideo (Tencent)](https://github.com/Tencent/HunyuanVideo)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/HunyuanVideo?style=social&color=white)](https://github.com/Tencent/HunyuanVideo/stargazers)  
+- **[HunyuanVideo (Tencent)](https://github.com/Tencent/HunyuanVideo)** [![GitHub_Stars](https://img.shields.io/github/stars/Tencent/HunyuanVideo?style=social&color=white)](https://github.com/Tencent/HunyuanVideo/stargazers)  
   Large-scale open-source video generation foundation model offering cinematic motion consistency, native aspect-ratio flexibility, and ComfyUI integration.
 
-- **[AI-Toolkit (ostris)](https://github.com/ostris/ai-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/ostris/ai-toolkit?style=social&color=white)](https://github.com/ostris/ai-toolkit/stargazers)  
+- **[AI-Toolkit (ostris)](https://github.com/ostris/ai-toolkit)** [![GitHub_Stars](https://img.shields.io/github/stars/ostris/ai-toolkit?style=social&color=white)](https://github.com/ostris/ai-toolkit/stargazers)  
   All-in-one open-source training suite for fine-tuning custom brand styles, product subjects, and character LoRAs on FLUX and diffusion models.
 
-- **[Kohya_ss](https://github.com/bmaltais/kohya_ss)** [![GitHub stars](https://img.shields.io/github/stars/bmaltais/kohya_ss?style=social&color=white)](https://github.com/bmaltais/kohya_ss/stargazers)  
+- **[Kohya_ss](https://github.com/bmaltais/kohya_ss)** [![GitHub_Stars](https://img.shields.io/github/stars/bmaltais/kohya_ss?style=social&color=white)](https://github.com/bmaltais/kohya_ss/stargazers)  
   Industry-standard GUI and training scripts for LoRA, DreamBooth, and textual inversion fine-tuning across Stable Diffusion and FLUX.
 
-- **[AnimateDiff](https://github.com/guoyww/AnimateDiff)** [![GitHub stars](https://img.shields.io/github/stars/guoyww/AnimateDiff?style=social&color=white)](https://github.com/guoyww/AnimateDiff/stargazers)  
+- **[AnimateDiff](https://github.com/guoyww/AnimateDiff)** [![GitHub_Stars](https://img.shields.io/github/stars/guoyww/AnimateDiff?style=social&color=white)](https://github.com/guoyww/AnimateDiff/stargazers)  
   Plug-and-play motion module framework turning personalized text-to-image diffusion models into consistent animation generators.
 
-- **[InstantID](https://github.com/instantX-research/InstantID)** [![GitHub stars](https://img.shields.io/github/stars/instantX-research/InstantID?style=social&color=white)](https://github.com/instantX-research/InstantID/stargazers)  
+- **[InstantID](https://github.com/instantX-research/InstantID)** [![GitHub_Stars](https://img.shields.io/github/stars/instantX-research/InstantID?style=social&color=white)](https://github.com/instantX-research/InstantID/stargazers)  
   Zero-shot identity-preserving image generation framework maintaining facial consistency from a single reference photo.
 
-- **[Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion)** [![GitHub stars](https://img.shields.io/github/stars/Acly/krita-ai-diffusion?style=social&color=white)](https://github.com/Acly/krita-ai-diffusion/stargazers)  
+- **[Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion)** [![GitHub_Stars](https://img.shields.io/github/stars/Acly/krita-ai-diffusion?style=social&color=white)](https://github.com/Acly/krita-ai-diffusion/stargazers)  
   Deep integration bringing generative fill, live painting, regional prompting, and ControlNet directly inside the open-source Krita digital painting suite.
 
-- **[IC-Light (Imposing Consistent Light)](https://github.com/lllyasviel/IC-Light)** [![GitHub stars](https://img.shields.io/github/stars/lllyasviel/IC-Light?style=social&color=white)](https://github.com/lllyasviel/IC-Light/stargazers)  
+- **[IC-Light (Imposing Consistent Light)](https://github.com/lllyasviel/IC-Light)** [![GitHub_Stars](https://img.shields.io/github/stars/lllyasviel/IC-Light?style=social&color=white)](https://github.com/lllyasviel/IC-Light/stargazers)  
   Open-source AI relighting framework capable of harmonizing foreground subjects and e-commerce product shots with any generated or studio background illumination.
 
-- **[MuseTalk](https://github.com/TMElyralab/MuseTalk)** [![GitHub stars](https://img.shields.io/github/stars/TMElyralab/MuseTalk?style=social&color=white)](https://github.com/TMElyralab/MuseTalk/stargazers)  
+- **[MuseTalk](https://github.com/TMElyralab/MuseTalk)** [![GitHub_Stars](https://img.shields.io/github/stars/TMElyralab/MuseTalk?style=social&color=white)](https://github.com/TMElyralab/MuseTalk/stargazers)  
   Real-time open-source audio-driven lip-sync framework for building self-hosted Synthesia-style digital video presenters.
 
-- **[IP-Adapter](https://github.com/tencent-ailab/IP-Adapter)** [![GitHub stars](https://img.shields.io/github/stars/tencent-ailab/IP-Adapter?style=social&color=white)](https://github.com/tencent-ailab/IP-Adapter/stargazers)  
+- **[IP-Adapter](https://github.com/tencent-ailab/IP-Adapter)** [![GitHub_Stars](https://img.shields.io/github/stars/tencent-ailab/IP-Adapter?style=social&color=white)](https://github.com/tencent-ailab/IP-Adapter/stargazers)  
   Lightweight image prompt adapter enabling style transfer, character consistency, and visual conditioning for diffusion models.
 
 **Frameworks for building custom systems**: Combine **ComfyUI** (headless API workflow engine), **FLUX.1 + ControlNet + IC-Light** (brand-consistent image & product generation), **Wan2.1 / MuseTalk** (video & avatar synthesis), and **Open-WebUI** (creative copy & prompt studio) for a complete, sovereign Creative & Generative AI platform.
