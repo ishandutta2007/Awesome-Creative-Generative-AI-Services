@@ -149,6 +149,9 @@ Sorted by GitHub Stars_Count (descending):
 - **[IP-Adapter](https://github.com/tencent-ailab/IP-Adapter)** [![GitHub_Stars](https://img.shields.io/github/stars/tencent-ailab/IP-Adapter?style=social&color=white)](https://github.com/tencent-ailab/IP-Adapter/stargazers)  
   Lightweight image prompt adapter enabling style transfer, character consistency, and visual conditioning for diffusion models.
 
+- **[Nexior](https://github.com/AceDataCloud/Nexior)** [![GitHub_Stars](https://img.shields.io/github/stars/AceDataCloud/Nexior?style=social&color=white)](https://github.com/AceDataCloud/Nexior/stargazers)
+  MIT-licensed self-hostable workspace for image, video and audio creation, with configurable branding. Generation uses the metered Ace Data Cloud API.
+
 **Frameworks for building custom systems**: Combine **ComfyUI** (headless API workflow engine), **FLUX.1 + ControlNet + IC-Light** (brand-consistent image & product generation), **Wan2.1 / MuseTalk** (video & avatar synthesis), and **Open-WebUI** (creative copy & prompt studio) for a complete, sovereign Creative & Generative AI platform.
 
 ---
