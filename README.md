@@ -55,6 +55,7 @@ The global **Creative & Generative AI Services** market is estimated at **$45B�
 | **[Jasper](https://jasper.ai)** | Enterprise AI marketing copilot and content automation platform engineered for on-brand campaign copywriting, visual asset generation, and multi-channel localization. | Pro at $69/mo ($59/mo billed annually) | 7-day free trial of Pro plan (credit card required; full feature access during trial) | $1.5B valuation |
 | **[Photoroom](https://photoroom.com)** | AI photo editing and e-commerce creative API automating instant background removal, AI shadows, virtual staging, and batch product catalog rendering. | Pro at $12.99/mo ($7.50/mo billed annually at ~$90/yr; 1,000 exports/mo) | Free-forever tier capped at 100–250 exports/mo, personal/non-commercial use only | $500M valuation (~$94M ARR) |
 | **[Midjourney](https://midjourney.com)** | Leading independent AI visual synthesis platform renowned for artistic aesthetics, style reference consistency, and web/Discord collaborative creation. | Basic at $10/mo ($8/mo billed annually; 3.3 Fast GPU hours/mo) | No permanent free tier or trial; occasional limited-time promo trials or fluctuating Niji·Journey mobile trials | ~$500M est. ARR (bootstrapped, no VC valuation) |
+| **[GenPlenty](https://genplenty.com/)** | Shares a monthly credit pool across image and video models so a creator can generate a still and animate it in the same workspace. | Lite: $96/year at renewal | No recurring free allocation verified | Undisclosed |
 
 ---
 
